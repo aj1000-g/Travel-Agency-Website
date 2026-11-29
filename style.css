@@ -1,0 +1,110 @@
+#one{
+    width : 1100px;
+    height: 1300px;
+    border: 2px solid black;
+    background-color: #f3f4f6;
+    font-family: Arial,sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+#first_header{
+    margin-left: 50px;
+    color: #316282;
+    margin-right: 200px;
+}
+#nav_links{
+    margin-top: 33px;
+    display: grid;
+    grid-template-columns: repeat(6,auto);
+    column-gap: 20px;
+}
+.links{
+    text-decoration: none;
+    color: black;
+}
+#two{
+    display: grid;
+    grid-template-columns: repeat(7,auto);
+}
+#hero{
+    height: 400px;
+    width: 100%;
+}
+#second_header{
+    color: #316282;
+}
+#inner_box{
+    margin-top: 90px;
+    text-align: center;
+}
+.Popular_Places_Image{
+    height : 250px;
+    width: 250px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-radius: 15px;
+}
+.Picture_1{
+    height : 150px;
+    width : 100%;
+    border-radius: 15px;
+}
+.place_name{
+    color: #316282;
+    margin-left: 10px;
+    font-weight: bolder;
+}
+.place_content{
+    margin-left: 10px;
+    font-size: 10px;
+}
+#all_images{
+    width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    column-gap: 10px;
+    margin-left: 20px;
+}
+#third_heading{
+    font-weight: bolder;
+    
+    color: #316282;
+}
+.Place_name{
+    font-weight: bolder;
+    color: #316282;
+    margin-left: 10px;
+}
+.Providing_things{
+    margin-left: 10px;
+    font-size: 10px;
+}
+.place_required_money{
+    margin-left: 10px;
+    font-size: larger;
+    font-weight: 900;
+    color: yellow;
+}
+.Place_cost{
+    height: 200px;
+    width: 250px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-radius: 15px;
+}
+#Amount_info{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    margin-left: 50px;
+    column-gap: 0px;
+}
+.Days{
+    margin-left: 10px;
+    font-size: 14px;
+}
+#third_part{
+    margin-top: 90px;
+    font-size: 30px;
+    text-align: center;
+}
